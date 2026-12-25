@@ -33,4 +33,7 @@ class User extends Authenticatable
     public function counters(){
         return $this->hasMany(Counter::class);
     }
+    public function subscriptionNumbers(){
+        return $this->hasMany(SubscriptionNumber::class);
+    }
 }

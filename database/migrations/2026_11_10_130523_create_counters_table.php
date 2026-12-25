@@ -16,7 +16,7 @@ return new class extends Migration
             $table->id();
             $table->timestamps();
             $table->foreignIdFor(User::class)->constrained()->cascadeOnDelete();
-              $table->string('private_number')->nullable();
+              $table->string('private_number')->nullable()->unique();
             $table->string('counter_type')->nullable();
         });
     }
