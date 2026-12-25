@@ -20,7 +20,7 @@ return new class extends Migration
             $table->string('password');
             $table->rememberToken();
             $table->timestamps();
-            $table->string('subscription_number')->nullable();
+            $table->timestamp('phone_verified_at')->nullable();
           
         });
 
